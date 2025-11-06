@@ -1,0 +1,9 @@
+# Ignore WiFi credentials and secrets
+config.h
+
+# Arduino build files
+*.bin
+*.elf
+*.map
+*.hex
+build/
